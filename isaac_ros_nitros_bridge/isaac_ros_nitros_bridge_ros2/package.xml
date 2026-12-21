@@ -21,7 +21,7 @@
 <?xml-model href="http://download.ros.org/schema/package_format3.xsd" schematypens="http://www.w3.org/2001/XMLSchema"?>
 <package format="3">
   <name>isaac_ros_nitros_bridge_ros2</name>
-  <version>5.1.0</version>
+  <version>5.2.0</version>
   <description>Converter between NITROS bridge messages and ROS 2 messages</description>
 
   <maintainer email="isaac-ros-maintainers@nvidia.com">Isaac ROS Maintainers</maintainer>
@@ -33,14 +33,11 @@
   <depend>cuda_buffer</depend>
   <depend>isaac_ros_common</depend>
   <depend>isaac_ros_nitros_bridge_interfaces</depend>
-  <depend>isaac_ros_tensor_msgs</depend>
-  <depend>isaac_ros_tensor_list_interfaces</depend>
   <depend>libboost-dev</depend>
   <depend>rclcpp</depend>
   <depend>rclcpp_components</depend>
   <depend>sensor_msgs</depend>
   <depend>std_msgs</depend>
-  <depend>tensor_msgs</depend>
   <test_depend>ament_lint_auto</test_depend>
   <test_depend>ament_lint_common</test_depend>
   <test_depend>isaac_ros_test</test_depend>
